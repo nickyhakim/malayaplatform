@@ -1,0 +1,7 @@
+{
+  "storage_type": "manus-storage",
+  "description": "Backup of all creator profile and cover images",
+  "base_url": "/manus-storage/",
+  "restore_instructions": "Upload these files back to Manus storage and update database URLs",
+  "files": []
+}
